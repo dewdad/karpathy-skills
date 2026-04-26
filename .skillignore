@@ -1,0 +1,2 @@
+# Hide non-skill files from skillshare discovery
+# (only skill directories with SKILL.md should be discovered)
